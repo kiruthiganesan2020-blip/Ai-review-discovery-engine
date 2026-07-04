@@ -1,0 +1,45 @@
+ingestion:
+  play_store:
+    provider: google_play_scraper  # outscraper | google_play_scraper
+    app_id: com.spotify.music
+    limit: 1000
+    sort: newest                  # newest | most_relevant | rating
+    lang: en
+    country: us
+    async_mode: false
+    request_delay_seconds: 1.0
+    max_retries: 3
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  clean_dir: data/clean
+  tagged_dir: data/tagged
+  clusters_dir: data/clusters
+  reports_dir: data/reports
+  exports_dir: data/exports
+
+cleaning:
+  min_word_count: 3
+  language: en
+  dedup_threshold: 0.95
+  remove_urls: true
+  remove_emojis: false
+
+enrichment:
+  provider: gemini
+  model: gemini-1.5-flash
+  batch_size: 20
+  max_retries: 3
+  temperature: 0.1
+
+clustering:
+  embedding_model: text-embedding-3-small
+  algorithm: hdbscan
+  min_cluster_size: 5
+  summary_top_n: 10
+
+reporting:
+  export_csv: true
+  export_json: true
+  generate_markdown: true

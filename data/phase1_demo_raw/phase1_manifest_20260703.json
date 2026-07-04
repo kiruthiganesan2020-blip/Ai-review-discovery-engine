@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-07-03T16:32:09.483773+00:00",
+  "phase": "phase_1_collection",
+  "entries": [
+    {
+      "source": "app_store",
+      "input_path": "data\\imports\\app_store.csv",
+      "output_path": "data\\phase1_demo_raw\\app_store_20260703.jsonl",
+      "review_count": 1,
+      "mode": "folder_import"
+    },
+    {
+      "source": "community_forum",
+      "input_path": "data\\imports\\community_forum.json",
+      "output_path": "data\\phase1_demo_raw\\community_forum_20260703.jsonl",
+      "review_count": 1,
+      "mode": "folder_import"
+    },
+    {
+      "source": "play_store",
+      "input_path": "data\\imports\\play_store.csv",
+      "output_path": "data\\phase1_demo_raw\\play_store_20260703.jsonl",
+      "review_count": 1,
+      "mode": "folder_import"
+    },
+    {
+      "source": "reddit",
+      "input_path": "data\\imports\\reddit.jsonl",
+      "output_path": "data\\phase1_demo_raw\\reddit_20260703.jsonl",
+      "review_count": 1,
+      "mode": "folder_import"
+    },
+    {
+      "source": "social_media",
+      "input_path": "data\\imports\\social_media.jsonl",
+      "output_path": "data\\phase1_demo_raw\\social_media_20260703.jsonl",
+      "review_count": 1,
+      "mode": "folder_import"
+    }
+  ],
+  "total_reviews": 5,
+  "sources": [
+    "app_store",
+    "community_forum",
+    "play_store",
+    "reddit",
+    "social_media"
+  ]
+}

@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.py[cod]
+*.log
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+data/raw/*.jsonl
+data/clean/
+data/tagged/
+data/clusters/
+data/reports/

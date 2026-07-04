@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-07-04T10:35:14.397128+00:00",
+  "phase": "phase_1_public_collection",
+  "output_path": "data\\scraped\\combined_reviews_20260704.jsonl",
+  "total_reviews": 93,
+  "sources": [
+    "app_store",
+    "play_store",
+    "reddit",
+    "social_media"
+  ],
+  "source_files": [
+    {
+      "source": "app_store",
+      "review_count": 24,
+      "output_path": "data\\scraped\\app_store\\app_store_reviews_20260704.jsonl",
+      "latest_path": "data\\scraped\\app_store\\app_store_reviews_latest.jsonl"
+    },
+    {
+      "source": "play_store",
+      "review_count": 25,
+      "output_path": "data\\scraped\\play_store\\play_store_reviews_20260704.jsonl",
+      "latest_path": "data\\scraped\\play_store\\play_store_reviews_latest.jsonl"
+    },
+    {
+      "source": "reddit",
+      "review_count": 19,
+      "output_path": "data\\scraped\\reddit\\reddit_reviews_20260704.jsonl",
+      "latest_path": "data\\scraped\\reddit\\reddit_reviews_latest.jsonl"
+    },
+    {
+      "source": "social_media",
+      "review_count": 25,
+      "output_path": "data\\scraped\\social_media\\social_media_reviews_20260704.jsonl",
+      "latest_path": "data\\scraped\\social_media\\social_media_reviews_latest.jsonl"
+    }
+  ],
+  "entries": [
+    {
+      "source": "play_store",
+      "review_count": 25,
+      "mode": "google_play_scraper"
+    },
+    {
+      "source": "app_store",
+      "review_count": 24,
+      "mode": "itunes_rss"
+    },
+    {
+      "source": "reddit",
+      "review_count": 19,
+      "mode": "pullpush_reddit_search"
+    },
+    {
+      "source": "social_media",
+      "review_count": 25,
+      "mode": "mastodon_public_tag"
+    }
+  ]
+}
