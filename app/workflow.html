@@ -239,7 +239,7 @@
   <header>
     <div class="wrap top">
       <div class="brand"><div class="dot">S</div> Review Analysis Workflow Tester</div>
-      <div><a href="/app/workflow.html">Workflow</a> &nbsp; <a href="/output/pdf/part1_review_analysis_workflow.pdf">1-slide deck</a></div>
+      <div><a href="./workflow.html">Workflow</a> &nbsp; <a href="../output/pdf/part1_review_analysis_workflow.pdf">1-slide deck</a></div>
     </div>
   </header>
 
@@ -431,7 +431,7 @@
     }
 
     async function loadStaticSourceFeedback() {
-      const response = await fetch("/data/scraped/combined_reviews_latest.jsonl");
+      const response = await fetch("../data/scraped/combined_reviews_latest.jsonl");
       if (!response.ok) return [];
       const text = await response.text();
       return text.split(/\r?\n/)
